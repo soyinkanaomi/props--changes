@@ -2,18 +2,13 @@ import { Quote, Star } from "lucide-react";
 
 type Testimonial = {
   quote: string;
-  name?: string; // optional, e.g. "Mrs. Adebayo". Leave out if they prefer
-  role: string; // e.g. "Homeowner"
-  area: string; // e.g. "Badagry"
-  rating?: number; // 1 to 5, only if the customer gave a rating
+  name?: string; 
+  role: string; 
+  area: string; 
+  rating?: number; 
 };
 
-// Add REAL reviews here, with the customer's permission. Never invent them.
-// The first one is shown large. Example of the shape (not a real review):
-// { quote: "Their words here.", name: "First name", role: "Homeowner", area: "Badagry" },
 const TESTIMONIALS: Testimonial[] = [];
-// Shown only while you run the site locally, so you can see the design.
-// Vite removes it from the live build.
 const PREVIEW: Testimonial[] = [
   {
     quote: "A real customer's words will appear here, shown large.",
