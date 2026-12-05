@@ -1,26 +1,86 @@
+// import { useState } from "react";
+// import type { Category } from "./data/Products";
+// import Header from "./components/Header";
+// import Hero from "./components/Hero";
+// import StockCategories from "./components/stockcategory";
+// // import TrustedBrands from "./components/trustedBrands";
+// // import ProductsSection from "./components/productSection";
+// import WhyChooseUs from "./components/whyChooseUs";
+// import ServiceQuote from "./components/serviceQoute";
+// import HowItWorks from "./components/howItWorks";
+// import DeliveryCalculator from "./components/deliveryCal";
+// import YardLocation from "./components/yardLocation";
+// // import QuoteDrawer from "./components/QuoteDrawer";
+// import WhatsAppFloat from "./components/WhatsAppFloat";
+// // import QuoteProvider from "./components/quoteProvider";
+// import Faq from "./components/faq";
+// import Footer from "./components/footer";
+// import FooterCta from "./components/footerCta";
+// import OurStory from "./components/ourStory";
+// import Testimonials from "./components/testimonial";
 
-import React, { useState } from "react";
-import Display from "./components/Display"
+// export default function App() {
+//   const [category, setCategory] = useState<Category | "All">("All");
 
-const App: React.FC = () => {
-  const [name, setName] = useState("Naomi");
+//   return (
+//     <>
+//     {/* // <QuoteProvider> */}
+//       <Header />
+//       <main>
+//         <Hero />
+//         <StockCategories onPick={setCategory} />
+//         <OurStory/>
+//         {/* <TrustedBrands /> */}
+//         {/* <ProductsSection category={category} onCategory={setCategory} /> */}
+//         <WhyChooseUs />
+//         <ServiceQuote />
+//         <HowItWorks />
+//         <DeliveryCalculator />
+//         <Testimonials/>
+//         <YardLocation />
+//         <Faq />
+//         <FooterCta />
+//       </main>
+//       <Footer />
+//       {/* <QuoteDrawer /> */}
+//       <WhatsAppFloat />
+//     {/* // </QuoteProvider> */}
+//     </>
+//   );
+// }
 
-  const handleChangeName = () => {
-    setName("Tope");
-  };
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import StockCategories from "./components/stockcategory";
+import WhyChooseUs from "./components/whyChooseUs";
+import OurStory from "./components/ourStory";
+import HowItWorks from "./components/howItWorks";
+import Testimonials from "./components/testimonial";
+import ServiceQuote from "./components/serviceQoute";
+import YardLocation from "./components/yardLocation";
+import Faq from "./components/faq";
+import FooterCta from "./components/footerCta";
+import Footer from "./components/footer";
+import WhatsAppFloat from "./components/WhatsAppFloat";
 
+export default function App() {
   return (
-    <div className="flex flex-col items-center justify-center h-screen gap-4">
-      <Display name={name} />
-
-      <button
-        onClick={handleChangeName}
-        className="px-4 py-2 bg-blue-600 text-white rounded"
-      >
-        Change Name
-      </button>
-    </div>
+    <>
+      <Header />
+      <main>
+        <Hero />
+        <StockCategories />
+        <WhyChooseUs />
+        <OurStory />
+        <HowItWorks />
+        <Testimonials />
+        <ServiceQuote />
+        <YardLocation />
+        <Faq />
+        <FooterCta />
+      </main>
+      <Footer />
+      <WhatsAppFloat />
+    </>
   );
-};
-
-export default App;
+}
